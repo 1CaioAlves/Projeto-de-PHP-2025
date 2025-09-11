@@ -12,6 +12,7 @@ echo "Nome: " . $nome; // O Ponto Faz a concatenação (junção) de textos e va
 
 // Para variaveis de numeros, msó não colocar aspas
 $anoNascimento = 1999;
+
 // Calculos no php funcionam igual a todas as linguagens de programação
 $idade = 2025 - $anoNascimento;
 echo "<br> Idade: " . $idade;
